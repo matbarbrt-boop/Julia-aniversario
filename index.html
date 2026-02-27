@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <section id="tela1" class="tela ativa">
+        <div class="card">
+            <img src="foto1.jpg" alt="Foto dela" class="foto-principal">
+            <h2>FELIZ ANIVERSARIO JUU!!</h2>
+            <p>É um presente de aniversario simples, Mas tambem de coração</p>
+            <button class="botao" onclick="irParaTela('tela2')">Passar pagina</button>
+        </div>
+    </section>
+
+    <section id="tela2" class="tela">
+        <div class="card">
+            <h2>Precisamos de mais fotos em dona bonita</h2>
+            <div class="galeria">
+                <img src="foto2.jpg" class="foto-galeria">
+                <img src="foto3.jpg" class="foto-galeria">
+                <img src="foto4.jpg" class="foto-galeria">
+                <img src="foto5.jpg" class="foto-galeria">
+            </div>
+            <p>Cada foto dessa guarda uma risada que demos. Obrigado por ser essa pessoa maravilhosa </p>
+            <button class="botao" onclick="irParaTela('tela3')">Ler minha carta →</button>
+        </div>
+    </section>
+
+    <section id="tela3" class="tela">
+        <div class="card">
+            <h2>Happy Birthday Juu! 🎂</h2>
+            <div class="texto-longo">
+                <p>Feliz aniversario lindona, que você tenha muitos anos de vida para eu fazer você rir e te irritar</p>
+                <p>Você é uma das melhores pessoas que eu ja conheci, muito obrigado por cada risada e alegria, ainda ficarei ctg por anos e anos</p>
+                <p>esse vai ter nosso ano, aproveite muito seu dia, Te amo muito!</p>
+            </div>
+            <button class="botao" onclick="lancarConfetes()">Soltar fogos! 🎆</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
